@@ -1,4 +1,8 @@
 export COMPOSE_FILE := "docker-compose.local.yml"
+TEMPLATES_DIR := "cash_register/templates"
+
+# Default Django just file with common commands. This file is imported by the main justfile, which can be used to override or extend these commands as needed.
+import? "/opt/django.just"
 
 ## Just does not yet manage signals for subprocesses reliably, which can lead to unexpected behavior.
 ## Exercise caution before expanding its usage in production environments.
